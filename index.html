@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>P7 Magnetism and Electromagnetism End of Unit Assessment</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap');
+        body { font-family: 'Inter', sans-serif; }
+        .answer-area { 
+            min-height: 120px;
+            resize: vertical;
+        }
+        .feedback-box {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen pb-20">
+
+    <!-- Header & Timer -->
+    <header class="sticky top-0 z-50 bg-white border-b border-gray-200 shadow-sm px-4 py-3">
+        <div class="max-w-4xl mx-auto flex justify-between items-center">
+            <div>
+                <h1 class="text-xl font-bold text-gray-800">P7 Magnetism and Electromagnetism End of Unit Assessment</h1>
+                <p class="text-sm text-gray-500">Total Marks: 26</p>
+            </div>
+            <div id="timer-display" class="text-2xl font-mono font-bold text-blue-600 bg-blue-50 px-4 py-2 rounded-lg border border-blue-200">
+                30:00
+            </div>
+        </div>
+    </header>
+
+    <main class="max-w-4xl mx-auto mt-8 px-4">
+        
+        <!-- Question 1 -->
+        <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6 mb-6">
+            <div class="flex justify-between items-start mb-4">
+                <h2 class="text-lg font-semibold text-gray-800">Question 1</h2>
+                <span class="bg-gray-100 text-gray-600 text-xs font-bold px-2 py-1 rounded">4 MARKS</span>
+            </div>
+            <p class="text-gray-700 mb-4">A group of students are using a compass during a geography field trip to navigate through a forest. One student notices that the compass needle always points in a particular direction. <strong>Explain why the compass needle points in a fixed direction and how this is linked to the Earth’s magnetic field.</strong></p>
+            <textarea id="q1-input" class="answer-area w-full p-4 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none" placeholder="Type your answer here..."></textarea>
+            <div id="q1-feedback" class="feedback-box hidden mt-4 p-4 rounded-lg"></div>
+        </div>
+
+        <!-- Question 2 -->
+        <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6 mb-6">
+            <div class="flex justify-between items-start mb-4">
+                <h2 class="text-lg font-semibold text-gray-800">Question 2</h2>
+                <span class="bg-gray-100 text-gray-600 text-xs font-bold px-2 py-1 rounded">4 MARKS</span>
+            </div>
+            <p class="text-gray-700 mb-4">An engineer is designing an electric rail system. A wire carrying a current of 3 A is placed in a magnetic field of strength 0.5 mT. The length of wire in the magnetic field is 0.2 m. <strong>Calculate the force acting on the wire.</strong> (Show your working and unit)</p>
+            <textarea id="q2-input" class="answer-area w-full p-4 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none" placeholder="Provide working and final answer..."></textarea>
+            <div id="q2-feedback" class="feedback-box hidden mt-4 p-4 rounded-lg"></div>
+        </div>
+
+        <!-- Question 3 -->
+        <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6 mb-6">
+            <div class="flex justify-between items-start mb-4">
+                <h2 class="text-lg font-semibold text-gray-800">Question 3</h2>
+                <span class="bg-gray-100 text-gray-600 text-xs font-bold px-2 py-1 rounded">6 MARKS</span>
+            </div>
+            <p class="text-gray-700 mb-4">A student takes apart a small battery-powered fan and observes that it contains a simple DC motor. <strong>Explain how a DC motor works.</strong></p>
+            <textarea id="q3-input" class="answer-area w-full p-4 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none" placeholder="Describe the process and components involved..."></textarea>
+            <div id="q3-feedback" class="feedback-box hidden mt-4 p-4 rounded-lg"></div>
+        </div>
+
+        <!-- Question 4 -->
+        <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6 mb-6">
+            <div class="flex justify-between items-start mb-4">
+                <h2 class="text-lg font-semibold text-gray-800">Question 4</h2>
+                <span class="bg-gray-100 text-gray-600 text-xs font-bold px-2 py-1 rounded">6 MARKS</span>
+            </div>
+            <p class="text-gray-700 mb-4">In a school experiment, a magnetic ball bearing and a steel ball bearing are dropped separately through a vertical copper pipe. The steel ball falls quickly, but the magnetic ball falls much more slowly. <strong>Explain why the magnetic ball falls more slowly than the steel ball.</strong></p>
+            <textarea id="q4-input" class="answer-area w-full p-4 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none" placeholder="Explain using principles of induction..."></textarea>
+            <div id="q4-feedback" class="feedback-box hidden mt-4 p-4 rounded-lg"></div>
+        </div>
+
+        <!-- Question 5 -->
+        <div class="bg-white rounded-xl shadow-sm border border-gray-200 p-6 mb-6">
+            <div class="flex justify-between items-start mb-4">
+                <h2 class="text-lg font-semibold text-gray-800">Question 5</h2>
+                <span class="bg-gray-100 text-gray-600 text-xs font-bold px-2 py-1 rounded">6 MARKS</span>
+            </div>
+            <p class="text-gray-700 mb-4">A power station uses a step-up transformer to increase the voltage from 25,000 V to 400,000 V before transmission. The primary coil has 500 turns. <strong>Calculate the number of turns in the secondary coil and explain why increasing the voltage is useful for power transmission.</strong></p>
+            <textarea id="q5-input" class="answer-area w-full p-4 border border-gray-300 rounded-lg focus:ring-2 focus:ring-blue-500 focus:border-transparent outline-none" placeholder="Calculation and explanation..."></textarea>
+            <div id="q5-feedback" class="feedback-box hidden mt-4 p-4 rounded-lg"></div>
+        </div>
+
+        <!-- Submission Section -->
+        <div class="mt-12 text-center">
+            <button id="submit-btn" class="bg-blue-600 hover:bg-blue-700 text-white font-bold py-4 px-12 rounded-full text-xl transition shadow-lg">
+                Submit Worksheet
+            </button>
+        </div>
+
+        <!-- Results Modal/Section -->
+        <div id="results-display" class="hidden mt-10 bg-white border-2 border-blue-500 rounded-2xl p-8 shadow-2xl">
+            <h2 class="text-3xl font-bold text-gray-900 mb-6">Your Performance Report</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8">
+                <div class="bg-gray-50 p-6 rounded-xl text-center">
+                    <p class="text-sm text-gray-500 uppercase font-bold mb-1">Total Score</p>
+                    <p id="total-score" class="text-4xl font-black text-blue-600">0/26</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl text-center">
+                    <p class="text-sm text-gray-500 uppercase font-bold mb-1">Percentage</p>
+                    <p id="percentage" class="text-4xl font-black text-blue-600">0%</p>
+                </div>
+                <div class="bg-gray-50 p-6 rounded-xl text-center">
+                    <p class="text-sm text-gray-500 uppercase font-bold mb-1">Grade</p>
+                    <p id="final-grade" class="text-4xl font-black text-green-600">U</p>
+                </div>
+            </div>
+            <div class="text-left bg-gray-50 p-4 rounded-lg">
+                <h3 class="font-bold mb-2">Examiner's General Feedback:</h3>
+                <p id="general-feedback" class="text-gray-700 italic">Please complete the worksheet to see your feedback.</p>
+            </div>
+            <button onclick="window.location.reload()" class="mt-6 text-blue-600 font-semibold hover:underline">Restart Test</button>
+        </div>
+
+    </main>
+
+    <script>
+        // Timer Logic
+        let timeLeft = 30 * 60; 
+        const timerElement = document.getElementById('timer-display');
+        let timerActive = true;
+
+        const countdown = setInterval(() => {
+            if (!timerActive) return;
+            const minutes = Math.floor(timeLeft / 60);
+            const seconds = timeLeft % 60;
+            timerElement.textContent = `${minutes}:${seconds < 10 ? '0' : ''}${seconds}`;
+            if (timeLeft <= 0) {
+                clearInterval(countdown);
+                submitWorksheet(); 
+            }
+            timeLeft--;
+        }, 1000);
+
+        function getGrade(percent) {
+            if (percent < 10) return "U";
+            if (percent < 20) return "Grade 1";
+            if (percent < 30) return "Grade 2";
+            if (percent < 40) return "Grade 3";
+            if (percent < 45) return "Grade 4";
+            if (percent < 50) return "Grade 5";
+            if (percent < 60) return "Grade 6";
+            if (percent < 70) return "Grade 7";
+            if (percent < 75) return "Grade 8";
+            return "Grade 9";
+        }
+
+        function markQuestion(id, response, keywords, totalMarks) {
+            let score = 0;
+            const res = response.toLowerCase();
+            const feedbackElement = document.getElementById(`${id}-feedback`);
+            let feedback = [];
+
+            keywords.forEach(k => {
+                const found = Array.isArray(k.term) ? k.term.some(t => res.includes(t.toLowerCase())) : res.includes(k.term.toLowerCase());
+                if (found) {
+                    score += k.val;
+                    feedback.push(`<span class="text-green-700 font-bold">✓ Mentioned:</span> ${Array.isArray(k.term) ? k.term[0] : k.term}`);
+                } else {
+                    feedback.push(`<span class="text-red-700 font-bold">✗ Missing:</span> ${k.hint}`);
+                }
+            });
+
+            score = Math.min(score, totalMarks);
+
+            feedbackElement.innerHTML = `
+                <div class="flex justify-between items-center mb-2">
+                    <span class="font-bold text-gray-800">Question Score: ${score}/${totalMarks}</span>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-2 text-sm">
+                    ${feedback.join('')}
+                </div>
+            `;
+            feedbackElement.classList.remove('hidden');
+            feedbackElement.classList.add(score > (totalMarks/2) ? 'bg-green-50' : 'bg-red-50');
+            
+            return score;
+        }
+
+        function submitWorksheet() {
+            timerActive = false;
+            let totalScore = 0;
+
+            // Q1 Marking (4 marks)
+            totalScore += markQuestion('q1', document.getElementById('q1-input').value, [
+                { term: ['needle is magnetic', 'compass is magnetic'], val: 1, hint: 'Needle is magnetic' },
+                { term: ['geographic north', 'points north'], val: 1, hint: 'Points to Geographic North' },
+                { term: 'magnetic south', val: 1, hint: "Geographic North is Earth's Magnetic South" },
+                { term: ['iron', 'nickel', 'cobalt', 'core'], val: 1, hint: 'Magnetic materials in core (Iron/Nickel/Cobalt)' }
+            ], 4);
+
+            // Q2 Marking (4 marks)
+            totalScore += markQuestion('q2', document.getElementById('q2-input').value, [
+                { term: ['0.0005', '5x10^-4'], val: 1, hint: 'B = 0.0005 conversion' },
+                { term: ['F = B x I x L', 'F = BIL'], val: 1, hint: 'F = B x I x L formula' },
+                { term: '0.0003', val: 1, hint: 'Calculation 0.0005 * 3 * 0.2' },
+                { term: ['0.0003N', '0.0003 N'], val: 1, hint: 'Final answer with Unit (0.0003N)' }
+            ], 4);
+
+            // Q3 Marking (6 marks)
+            totalScore += markQuestion('q3', document.getElementById('q3-input').value, [
+                { term: 'coil', val: 1, hint: 'Coil connected to power source' },
+                { term: 'magnetic field', val: 1, hint: 'Field created around wire' },
+                { term: 'interacts', val: 1, hint: 'Interaction of two fields' },
+                { term: 'force', val: 1, hint: 'Experiences a force' },
+                { term: ["Fleming's left-hand rule", 'left hand rule'], val: 1, hint: "Fleming's Left-Hand Rule" },
+                { term: ['increase', 'speed', 'current'], val: 1, hint: 'How to increase speed (current/magnetism/length)' }
+            ], 6);
+
+            // Q4 Marking (6 marks)
+            totalScore += markQuestion('q4', document.getElementById('q4-input').value, [
+                { term: 'gravity', val: 1, hint: 'Steel acted on only by gravity' },
+                { term: 'faster', val: 1, hint: 'Steel falls faster' },
+                { term: ['opposes', 'opposing'], val: 1, hint: 'Magnetic field opposes motion' },
+                { term: 'induces', val: 1, hint: 'Induces an EMF/Field' },
+                { term: 'alternating pd', val: 1, hint: 'Induces alternating PD' },
+                { term: ['changing magnetic field', 'changing field'], val: 1, hint: 'Changing magnetic field' }
+            ], 6);
+
+            // Q5 Marking (6 marks)
+            totalScore += markQuestion('q5', document.getElementById('q5-input').value, [
+                { term: ['8000', '8,000'], val: 2, hint: 'Calculation = 8000 turns' },
+                { term: 'increases voltage', val: 1, hint: 'Increases Voltage' },
+                { term: 'decreases current', val: 1, hint: 'Decreases Current' },
+                { term: ['thermal', 'heat'], val: 1, hint: 'Reduces energy lost as thermal energy' },
+                { term: 'resistance', val: 1, hint: 'Resistance in power lines' }
+            ], 6);
+
+            const percentage = Math.round((totalScore / 26) * 100);
+            const grade = getGrade(percentage);
+
+            document.getElementById('total-score').textContent = `${totalScore}/26`;
+            document.getElementById('percentage').textContent = `${percentage}%`;
+            document.getElementById('final-grade').textContent = grade;
+            
+            document.getElementById('results-display').classList.remove('hidden');
+            document.getElementById('submit-btn').classList.add('hidden');
+            document.getElementById('results-display').scrollIntoView({ behavior: 'smooth' });
+        }
+
+        document.getElementById('submit-btn').addEventListener('click', submitWorksheet);
+
+    </script>
+</body>
+</html>
